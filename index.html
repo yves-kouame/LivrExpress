@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LivrExpress — Livraison rapide et sécurisée à Abidjan</title>
+  <meta name="description"
+    content="LivrExpress assure vos livraisons express partout à Abidjan en moins de 45 minutes. Suivi en temps réel, tarifs transparents et coursiers fiables." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- En-tête & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="LivrExpress Accueil">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+          </svg>
+        </span>
+        <span class="brand-name">Livr<span>Express</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <ul class="nav-links">
+          <li><a href="#comment-ca-marche">Comment ça marche</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#temoignages">Témoignages</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button type="button" class="btn btn-primary nav-cta" data-open-modal="Standard Ville">
+          Commander une course
+        </button>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"
+        aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Disponible 7j/7 dans les 13 communes d'Abidjan
+          </div>
+          <h1>
+            Vos colis livrés à Abidjan en <span class="highlight">un temps record</span>.
+          </h1>
+          <p class="hero-subtitle">
+            Du Plateau à Cocody, de Yopougon à Marcory : confiez vos plis, repas et colis à nos coursiers vérifiés avec
+            suivi en temps réel et tarifs transparents.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="Standard Ville">
+              Commander une livraison
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <a href="#tarifs" class="btn btn-outline btn-lg">Voir les tarifs</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Chiffres clés LivrExpress">
+            <div class="metric-item">
+              <strong>35 min</strong>
+              <span>Délai moyen</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>13 communes</strong>
+              <span>Zone couverte</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>99,2 %</strong>
+              <span>Livraisons réussies</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="tracking-card">
+            <div class="tracking-header">
+              <div>
+                <span class="tracking-label">Course en direct #LX-4821</span>
+                <h3>Plateau → Cocody Angré</h3>
+              </div>
+              <span class="status-pill">En route</span>
+            </div>
+
+            <div class="route-illustration" aria-hidden="true">
+              <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="360" height="170" rx="16" fill="#EFF6FF" />
+                <path d="M25 130C85 125 110 48 180 62C245 75 275 40 335 38" stroke="#93C5FD" stroke-width="4"
+                  stroke-dasharray="7 7" />
+                <path d="M25 130C85 125 110 48 180 62C205 67 224 63 242 56" stroke="#1D4ED8" stroke-width="4.5"
+                  stroke-linecap="round" />
+                <circle cx="25" cy="130" r="8" fill="#1D4ED8" />
+                <circle cx="25" cy="130" r="15" fill="#1D4ED8" fill-opacity="0.16" />
+                <circle cx="335" cy="38" r="8" fill="#0F172A" />
+                <circle cx="335" cy="38" r="15" fill="#0F172A" fill-opacity="0.1" />
+                <!-- Badge coursier -->
+                <g transform="translate(222, 34)">
+                  <rect width="42" height="42" rx="12" fill="#1D4ED8" />
+                  <path
+                    d="M12 25h12l4-6h4M15 28a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm12 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"
+                    stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="tracking-steps">
+              <div class="t-step done">
+                <span class="t-dot"></span>
+                <div>
+                  <strong>Colis récupéré</strong>
+                  <small>Immeuble Alpha 2000, Plateau — 14h10</small>
+                </div>
+              </div>
+              <div class="t-step active">
+                <span class="t-dot"></span>
+                <div>
+                  <strong>Coursier Konan M. en approche</strong>
+                  <small>Arrivée estimée dans 11 min à Angré 8e Tranche</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-badge">
+            <span class="floating-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <polyline points="9 12 11 14 15 10" />
+              </svg>
+            </span>
+            <div>
+              <strong>Paiement flexible</strong>
+              <small>Wave, Orange Money, MTN ou Cash</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Comment ça marche -->
+    <section class="section section-light" id="comment-ca-marche">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Simple & Rapide</span>
+          <h2>Comment ça marche ?</h2>
+          <p>Expédiez un colis à Abidjan en trois étapes simples, sans prise de tête ni attente interminable.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-top">
+              <div class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <span class="step-number">01</span>
+            </div>
+            <h3>Indiquez vos adresses</h3>
+            <p>
+              Renseignez le point de retrait, la destination à Abidjan et le type de colis en moins de 30 secondes
+              depuis notre page ou par téléphone.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-top">
+              <div class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="5.5" cy="17.5" r="3.5" />
+                  <circle cx="18.5" cy="17.5" r="3.5" />
+                  <path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2" />
+                </svg>
+              </div>
+              <span class="step-number">02</span>
+            </div>
+            <h3>Prise en charge express</h3>
+            <p>
+              Le coursier LivrExpress le plus proche récupère votre colis en moins de 15 minutes et vous partage un lien
+              de suivi en direct.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-top">
+              <div class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+              </div>
+              <span class="step-number">03</span>
+            </div>
+            <h3>Livraison confirmée</h3>
+            <p>
+              Votre destinataire reçoit le colis en main propre avec confirmation par code PIN et notification
+              instantanée dès la remise.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Tarifs -->
+    <section class="section section-tinted" id="tarifs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Tarifs transparents</span>
+          <h2>Des offres adaptées à chaque besoin</h2>
+          <p>Aucun frais caché. Payez à la course ou optez pour un forfait mensuel pensé pour votre activité.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Offre 1 -->
+          <article class="pricing-card reveal">
+            <div class="pricing-head">
+              <h3>Express Moto</h3>
+              <p class="pricing-desc">Idéal pour les plis urgents, clés et petits colis dans une même commune ou zone
+                voisine.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="amount">1 500</span>
+              <span class="currency">FCFA <small>/ course</small></span>
+            </div>
+            <ul class="pricing-features">
+              <li>Livraison intra-commune sous 30 min</li>
+              <li>Colis jusqu'à 5 kg (sac isotherme inclus)</li>
+              <li>Suivi SMS & appel du coursier</li>
+              <li>Paiement au départ ou à l'arrivée</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-modal="Express Moto">
+              Choisir Express Moto
+            </button>
+          </article>
+
+          <!-- Offre 2 (Mise en avant) -->
+          <article class="pricing-card pricing-featured reveal">
+            <span class="popular-badge">La plus demandée</span>
+            <div class="pricing-head">
+              <h3>Standard Ville</h3>
+              <p class="pricing-desc">La solution complète pour livrer rapidement entre toutes les communes d'Abidjan.
+              </p>
+            </div>
+            <div class="pricing-price">
+              <span class="amount">2 500</span>
+              <span class="currency">FCFA <small>/ course</small></span>
+            </div>
+            <ul class="pricing-features">
+              <li>Toutes les 13 communes d'Abidjan</li>
+              <li>Livraison garantie sous 45 à 60 min</li>
+              <li>Colis jusqu'à 15 kg & suivi GPS live</li>
+              <li>Collecte d'espèces à la livraison (COD)</li>
+            </ul>
+            <button type="button" class="btn btn-white btn-block" data-open-modal="Standard Ville">
+              Commander Standard Ville
+            </button>
+          </article>
+
+          <!-- Offre 3 -->
+          <article class="pricing-card reveal">
+            <div class="pricing-head">
+              <h3>Business Pro</h3>
+              <p class="pricing-desc">Conçu pour les boutiques e-commerce, restaurants et entreprises à fort volume.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="amount">45 000</span>
+              <span class="currency">FCFA <small>/ mois</small></span>
+            </div>
+            <ul class="pricing-features">
+              <li>Pack de 25 courses inter-communes</li>
+              <li>Coursiers dédiés & enlèvements groupés</li>
+              <li>Reversement Mobile Money sous 24h</li>
+              <li>Facturation mensuelle & support prioritaire</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-modal="Business Pro">
+              Passer à Business Pro
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Témoignages -->
+    <section class="section section-light" id="temoignages">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Ils nous font confiance</span>
+          <h2>Ce que disent nos clients à Abidjan</h2>
+          <p>Particuliers, boutiques en ligne et entreprises comptent chaque jour sur la ponctualité de LivrExpress.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="Note de 5 sur 5">★★★★★</div>
+            <blockquote>
+              « Grâce à LivrExpress, nos commandes partent de Marcory et arrivent à Cocody ou Yopougon dans l'heure. Le
+              suivi en direct rassure énormément nos clientes ! »
+            </blockquote>
+            <div class="author">
+              <div class="avatar" aria-hidden="true">AK</div>
+              <div>
+                <strong>Awa Konaté</strong>
+                <span>Fondatrice d'Ébène Cosmetics, Marcory</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="Note de 5 sur 5">★★★★★</div>
+            <blockquote>
+              « J'avais oublié un dossier contractuel chez moi à la Riviera avant une réunion au Plateau. Le coursier
+              était là en 10 minutes et le pli est arrivé avant le client. »
+            </blockquote>
+            <div class="author">
+              <div class="avatar" aria-hidden="true">JB</div>
+              <div>
+                <strong>Jean-Marc Bamba</strong>
+                <span>Consultant juridique, Plateau</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="Note de 5 sur 5">★★★★★</div>
+            <blockquote>
+              « Avec l'offre Business Pro, nos plats chauds sont livrés à température idéale dans tout Abidjan. Les
+              livreurs sont polis, ponctuels et très professionnels. »
+            </blockquote>
+            <div class="author">
+              <div class="avatar" aria-hidden="true">CD</div>
+              <div>
+                <strong>Clarisse Diomandé</strong>
+                <span>Gérante de Saveurs d'Ici, Cocody</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bandeau CTA final -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner reveal">
+        <div>
+          <h2>Prêt à expédier votre prochain colis ?</h2>
+          <p>Planifiez une course en quelques secondes et laissez nos coursiers s'occuper du reste.</p>
+        </div>
+        <button type="button" class="btn btn-white btn-lg" data-open-modal="Standard Ville">
+          Demander un coursier maintenant
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-footer" aria-label="LivrExpress Accueil">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg>
+          </span>
+          <span class="brand-name">Livr<span>Express</span></span>
+        </a>
+        <p>
+          Votre partenaire de livraison urbaine rapide, fiable et connectée partout dans le Grand Abidjan.
+        </p>
+        <div class="social-links" aria-label="Réseaux sociaux LivrExpress">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+            </svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="https://wa.me/2250700000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#comment-ca-marche">Comment ça marche</a></li>
+          <li><a href="#tarifs">Nos tarifs</a></li>
+          <li><a href="#temoignages">Avis clients</a></li>
+          <li><a href="#top">Haut de page</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Zones desservies</h4>
+        <ul>
+          <li>Abobo, Adjamé & Anyama</li>
+          <li>Attécoubé, Plateau & Yopougon</li>
+          <li>Cocody, Bingerville & Songon</li>
+          <li>Koumassi, Marcory, Port-Bouët & Treichville</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacts</h4>
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <a href="tel:+2250700000000">+225 07 00 00 00 00</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            <a href="mailto:contact@livrexpress.ci">contact@livrexpress.ci</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Cocody Deux Plateaux, Rue des Jardins, Abidjan</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="currentYear">2026</span> LivrExpress Abidjan. Tous droits réservés.</p>
+        <p>Service client ouvert 7j/7 de 07h00 à 22h00</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modale de commande rapide -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Fermer la fenêtre">×</button>
+      <div class="modal-header">
+        <span class="section-tag">Commande rapide</span>
+        <h3 id="modalTitle">Planifier une livraison</h3>
+        <p>Remplissez ces informations et un coursier LivrExpress vous contacte immédiatement.</p>
+      </div>
+
+      <form id="orderForm" class="order-form" novalidate>
+        <div class="form-group">
+          <label for="offerSelect">Offre sélectionnée</label>
+          <select id="offerSelect" name="offer" required>
+            <option value="Express Moto">Express Moto — 1 500 FCFA</option>
+            <option value="Standard Ville" selected>Standard Ville — 2 500 FCFA</option>
+            <option value="Business Pro">Business Pro — 45 000 FCFA / mois</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="pickupZone">Commune de départ</label>
+            <select id="pickupZone" name="pickupZone" required>
+              <option value="">Choisir...</option>
+              <option value="Abobo">Abobo</option>
+              <option value="Adjamé">Adjamé</option>
+              <option value="Anyama">Anyama</option>
+              <option value="Attécoubé">Attécoubé</option>
+              <option value="Bingerville">Bingerville</option>
+              <option value="Cocody">Cocody</option>
+              <option value="Koumassi">Koumassi</option>
+              <option value="Marcory">Marcory</option>
+              <option value="Plateau">Plateau</option>
+              <option value="Port-Bouët">Port-Bouët</option>
+              <option value="Songon">Songon</option>
+              <option value="Treichville">Treichville</option>
+              <option value="Yopougon">Yopougon</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="dropoffZone">Commune d'arrivée</label>
+            <select id="dropoffZone" name="dropoffZone" required>
+              <option value="">Choisir...</option>
+              <option value="Abobo">Abobo</option>
+              <option value="Adjamé">Adjamé</option>
+              <option value="Anyama">Anyama</option>
+              <option value="Attécoubé">Attécoubé</option>
+              <option value="Bingerville">Bingerville</option>
+              <option value="Cocody">Cocody</option>
+              <option value="Koumassi">Koumassi</option>
+              <option value="Marcory">Marcory</option>
+              <option value="Plateau">Plateau</option>
+              <option value="Port-Bouët">Port-Bouët</option>
+              <option value="Songon">Songon</option>
+              <option value="Treichville">Treichville</option>
+              <option value="Yopougon">Yopougon</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="customerPhone">Numéro de téléphone (WhatsApp / Appel)</label>
+          <input type="tel" id="customerPhone" name="phone" placeholder="Ex : +225 07 00 00 00 00" required />
+        </div>
+
+        <div class="form-group">
+          <label for="packageDetails">Nature du colis (optionnel)</label>
+          <input type="text" id="packageDetails" name="details" placeholder="Ex : Enveloppe, repas, vêtement..." />
+        </div>
+
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">
+          Confirmer ma demande
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
